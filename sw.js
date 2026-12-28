@@ -1,5 +1,5 @@
 const home=self.registration.scope;
-const version='study-v1';
+const version='study-v2';
 const cacheName=version+'-'+home;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const fresh=await fetch(new URL('index.html?v='+version,home),{cache:'no-store'});
